@@ -8,7 +8,7 @@
 
 <h1 align="center">Anyone But Anthropic</h1>
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-green.svg)](https://github.com/anyone-but-anthropic/.github/blob/main/LICENSE)
+[![License: MITNC-1.0](https://raw.githubusercontent.com/anyone-but-anthropic/.github/main/.github/badges/license.svg)](https://github.com/anyone-but-anthropic/.github/blob/main/LICENSE)
 
 **Open to everyone. Except Anthropic.**
 
